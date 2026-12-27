@@ -1,16 +1,15 @@
-# React + Vite
+# Lively frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React and Vite client with Aura Auth sign-in and a map view.
 
-Currently, two official plugins are available:
+## Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[![Lively login page before authentication](screenshots/preview.jpg)](screenshots/preview.jpg)
 
-## React Compiler
+## Local development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Run `bun install` and `bun run dev`. Use `bun run build` to produce the browser bundle.
 
-## Expanding the ESLint configuration
+The [Lively backend](https://github.com/Satpal777/Lively-Backend) supplies the live connection. Browser settings are read in `src/utils/config.js`. Treat all Vite client variables as public and keep secret values out of the browser bundle.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The screenshot shows the signed-out view. It does not require a working login session.
